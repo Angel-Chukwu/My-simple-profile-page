@@ -1,0 +1,84 @@
+body {
+    font-family: arial, sans-serif;
+    background-color: #f043d3;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    font-size: 50px;
+}
+
+.profile-section {
+  text-align: center;
+}
+
+.profile-section p {
+    font-size: 17px;
+}
+
+
+
+.profile-section img {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+    width: 100px;
+    border-radius: 50%;
+
+}
+
+.about-section h2 {
+    text-align: center;
+    color: #fff;
+    font-size: 40px;
+}
+
+.about-section p.card {
+    background-color: #fff;
+    text-align: center;
+    font-size: 25px;
+    border-radius: 10px;
+
+
+}
+
+.webhob-section {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+.webhob-section h3 {
+    justify-content: center;
+}
+
+.webhob-section a {
+    display: block;
+}
+
+.form-section {
+    text-align: center;
+    background-color: #e987d9;
+    margin: 20px 20px 20px 20px;
+    padding: 20px 20px 20px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.form-section h2 {
+    color: #fff;
+    font-size: 40px;
+}
+
+.form-section input, .form-section textarea {
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    background: transparent;
+    border: 1px solid #ccc;
+}
+
+
